@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erasure-lab"
+version = "0.1.0"
+description = "Exact finite-population analogue of concept erasure as a finite-sample problem: in-sample illusion, held-out leakage curve, plug-in prediction, SAE trimming vs decoder atom-span prior"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["erasure_lab"]
